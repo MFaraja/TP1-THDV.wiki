@@ -10,7 +10,7 @@
 
 ### Added Interaction system
 
-Collision with boxes
+Player collision with boxes
 
 # **Level**
 
@@ -22,3 +22,6 @@ Finish Gray boxing tutorial level
 * Walls
 * Floor
 * Boxes
+
+## Sound
+* Player steps
