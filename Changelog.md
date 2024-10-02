@@ -1,20 +1,20 @@
-**Version 0.1.0**
+# **Version 0.1.0**
 
-**Player**
+## **Player**
 
-Added movement
+### Added movement
 * WASD to move
 * Shift to run
 * Spacebar to jump
 * Ctrl to crouch
 
-**Level**
+# **Level**
 
 Finish Gray boxing tutorial level
 
-**Textures**
+# **Textures**
 
-Added textures
+## Added textures
 * Walls
 * Floor
 * Boxes
