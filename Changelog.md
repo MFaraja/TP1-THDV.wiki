@@ -8,6 +8,10 @@
 * Spacebar to jump
 * Ctrl to crouch
 
+### Added Interaction system
+
+Collision with boxes
+
 # **Level**
 
 Finish Gray boxing tutorial level
