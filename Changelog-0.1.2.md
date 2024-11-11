@@ -1,3 +1,2 @@
 # Features
-* Lose condition added
-  * Enemy
+## Enemy added
