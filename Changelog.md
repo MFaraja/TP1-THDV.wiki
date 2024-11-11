@@ -25,3 +25,22 @@ Finish Gray boxing tutorial level
 
 ## Sound
 * Player steps
+
+# **Version 0.1.1**
+
+## **Player**
+
+### Grab mechanic added
+### Climb mechanic added
+
+# **Version 0.1.2**
+
+# Key added
+
+# **Version 0.1.3**
+
+# Enemy added
+
+# **Version 0.1.4**
+
+# Polished grab and climbing mechanics
