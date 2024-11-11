@@ -35,12 +35,22 @@ Finish Gray boxing tutorial level
 
 # **Version 0.1.2**
 
-# Key added
+## Key added
+
+## UI added
 
 # **Version 0.1.3**
 
-# Enemy added
+## Enemy added
 
 # **Version 0.1.4**
 
-# Polished grab and climbing mechanics
+## Polished grab and climbing mechanics
+
+# **Version 0.1.5**
+
+## Main menu and Pause menu added
+
+# **Version 0.2.0**
+
+## Build made and posted on Itch.io
